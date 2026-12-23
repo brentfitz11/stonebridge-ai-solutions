@@ -21,7 +21,7 @@ Pushes to `main` deploy automatically. The site is a static export with no Postg
 
 ## Cloudflare Workers
 
-If this repository is connected as a Cloudflare Worker, `wrangler.jsonc` points Static Assets at `./out`. After `npm run build`, deploy with `npx wrangler deploy`.
+If this repository is connected as a Cloudflare Worker, `wrangler.jsonc` points Static Assets at `./out`. After `npm run build`, deploy with `npx wrangler deploy`. Pull request previews use `npx wrangler preview`, which needs the empty `previews` block in `wrangler.jsonc`.
 
 ## Build
 
